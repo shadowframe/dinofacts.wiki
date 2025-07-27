@@ -1,3 +1,6 @@
+https://go.lightnode.com/tech/install-tmux-on-ubuntu
+
+
 # Start a new session
 tmux
 
