@@ -1,22 +1,67 @@
-Clone ein Repo auf deinen Rechner oder Server:
+## 🐙 Git Repository klonen & Python Umgebung einrichten
 
-`git clone git@github.com:shadowframe/REPONAME.git`
+### 1. Repository klonen
 
-Wechsle in das Verzeichnis:
+Kopiere das gewünschte Repository auf deinen Rechner oder Server:
 
-`cd REPONAME`
+```bash
+git clone git@github.com:shadowframe/REPONAME.git
+```
 
-Erstelle eine Virtuelle Python Umgebung und aktiviere sie
+### 2. Wechsle in das geklonte Verzeichnis
 
-Wenn du Windows nutzt beachte unbedingt, dass die Befehle anders lauten als auf MacOS und Linux, du findetst die Windows Befehle auf folgender Seite:
+```bash
+cd REPONAME
+```
 
-https://www.w3schools.com/python/python_virtualenv.asp
+### 3. Virtuelle Python-Umgebung erstellen
 
-`python -m venv .venv` # Auf Windows und Linux gleich
+Der folgende Befehl funktioniert auf **MacOS**, **Linux** und **Windows** (CMD/Powershell):
 
-`source .venv/bin/activate`
+```bash
+python -m venv .venv
+```
 
-`.venv\Scripts\activate` # für windows Backslash statt Slash und ohne "source"
+### 4. Virtuelle Umgebung aktivieren
 
-# nur wenn notwendig, vor Ausführung lieber googeln 
-git config --global pull. rebase true
+- **MacOS / Linux:**
+
+    ```bash
+    source .venv/bin/activate
+    ```
+
+- **Windows (CMD):**
+
+    ```cmd
+    .venv\Scripts\activate
+    ```
+
+- **Windows (PowerShell):**
+
+    ```powershell
+    .venv\Scripts\Activate.ps1
+    ```
+
+> **Hinweis:**  
+> Auf Windows unterscheidet sich die Aktivierung der Umgebung.  
+> Mehr Infos findest du hier:  
+> [Python Virtual Environments (w3schools)](https://www.w3schools.com/python/python_virtualenv.asp)
+
+---
+
+### 5. Abhängigkeiten installieren
+
+Falls eine `requirements.txt` vorhanden ist, installiere alle benötigten Pakete mit:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 6. Anwendung starten
+
+Starte die Anwendung wie in der jeweiligen Projektbeschreibung angegeben, z.B.:
+
+```bash
+streamlit run
