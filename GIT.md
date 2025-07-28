@@ -1,5 +1,13 @@
 # GIT die wichtigsten Befehle
 
+## Git installieren und konfigurieren
+
+### 1. GIT herunterladen:
+
+[git-scm.com](https://git-scm.com/downloads/win)
+
+### 2. 
+
 ## 🐙 Git Repository klonen & Python Umgebung einrichten
 
 ### 1. Repository klonen
